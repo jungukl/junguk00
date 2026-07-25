@@ -239,6 +239,7 @@ h1 {
 .video-box img{
   width: 42.4rem;
   height: 21.8rem;
+  object-fit: cover;
 }
 
 .text-box {
@@ -301,7 +302,7 @@ h1 {
   background-color: #58bd0f;
   grid-template-columns: 1fr 2fr;
   overflow: hidden;
-  padding-bottom: 0%;
+  padding-bottom: 10%;
 }
 .section.green .inner {
   width: 100%;
